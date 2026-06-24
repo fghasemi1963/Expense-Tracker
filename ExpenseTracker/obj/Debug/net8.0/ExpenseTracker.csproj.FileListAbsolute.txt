@@ -1,0 +1,14 @@
+D:\Briging-Program_Humber-2026\C#\Assignment 2\Assignment2With_NET8\ExpenseTracker\bin\Debug\net8.0\ExpenseTracker.exe
+D:\Briging-Program_Humber-2026\C#\Assignment 2\Assignment2With_NET8\ExpenseTracker\bin\Debug\net8.0\ExpenseTracker.deps.json
+D:\Briging-Program_Humber-2026\C#\Assignment 2\Assignment2With_NET8\ExpenseTracker\bin\Debug\net8.0\ExpenseTracker.runtimeconfig.json
+D:\Briging-Program_Humber-2026\C#\Assignment 2\Assignment2With_NET8\ExpenseTracker\bin\Debug\net8.0\ExpenseTracker.dll
+D:\Briging-Program_Humber-2026\C#\Assignment 2\Assignment2With_NET8\ExpenseTracker\bin\Debug\net8.0\ExpenseTracker.pdb
+D:\Briging-Program_Humber-2026\C#\Assignment 2\Assignment2With_NET8\ExpenseTracker\obj\Debug\net8.0\ExpenseTracker.GeneratedMSBuildEditorConfig.editorconfig
+D:\Briging-Program_Humber-2026\C#\Assignment 2\Assignment2With_NET8\ExpenseTracker\obj\Debug\net8.0\ExpenseTracker.AssemblyInfoInputs.cache
+D:\Briging-Program_Humber-2026\C#\Assignment 2\Assignment2With_NET8\ExpenseTracker\obj\Debug\net8.0\ExpenseTracker.AssemblyInfo.cs
+D:\Briging-Program_Humber-2026\C#\Assignment 2\Assignment2With_NET8\ExpenseTracker\obj\Debug\net8.0\ExpenseTracker.csproj.CoreCompileInputs.cache
+D:\Briging-Program_Humber-2026\C#\Assignment 2\Assignment2With_NET8\ExpenseTracker\obj\Debug\net8.0\ExpenseTracker.dll
+D:\Briging-Program_Humber-2026\C#\Assignment 2\Assignment2With_NET8\ExpenseTracker\obj\Debug\net8.0\refint\ExpenseTracker.dll
+D:\Briging-Program_Humber-2026\C#\Assignment 2\Assignment2With_NET8\ExpenseTracker\obj\Debug\net8.0\ExpenseTracker.pdb
+D:\Briging-Program_Humber-2026\C#\Assignment 2\Assignment2With_NET8\ExpenseTracker\obj\Debug\net8.0\ExpenseTracker.genruntimeconfig.cache
+D:\Briging-Program_Humber-2026\C#\Assignment 2\Assignment2With_NET8\ExpenseTracker\obj\Debug\net8.0\ref\ExpenseTracker.dll
