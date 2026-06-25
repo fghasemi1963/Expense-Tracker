@@ -27,7 +27,15 @@ public static class BudgetRules
     public static decimal ValidateAmount(decimal amount)
     {
         // TODO: guard clauses + decimal.Round(amount, 2)
-        throw new NotImplementedException();
+
+        if (amount <= 0)
+            throw new InvalidExpenseException("Amount must be greater than zero.");
+
+        if (amount > MaxAmount)
+            throw new InvalidExpenseException($"Amount cannot exceed {MaxAmount}.");
+
+
+        return decimal.Round(amount, 2);
     }
 
     /// <summary>
@@ -38,8 +46,16 @@ public static class BudgetRules
     /// </summary>
     public static string ClassifyAmount(decimal amount)
     {
-        // TODO
-        throw new NotImplementedException();
+        if (amount <= 0)
+            throw new InvalidExpenseException("Amount must be positive.");
+
+        return amount switch
+        {
+            < 10m => "Micro",
+            < 50m => "Small",
+            < 200m => "Medium",
+            _ => "Large"
+        };
     }
 
     /// <summary>
@@ -52,7 +68,18 @@ public static class BudgetRules
     public static string? NormalizeCategory(string? input)
     {
         // TODO
-        throw new NotImplementedException();
+        if (string.IsNullOrWhiteSpace(input))
+            throw new NullReferenceException("Invalid category");
+
+        return input.Trim().ToLowerInvariant() switch
+        {
+            "food" or "f" => "Food",
+            "transport" or "t" => "Transport",
+            "utilities" or "u" => "Utilities",
+            "entertainment" or "e" => "Entertainment",
+            "other" or "o" => "Other",
+            _ => throw new NullReferenceException("Invalid category")
+        };
     }
 
     /// <summary>
@@ -62,8 +89,16 @@ public static class BudgetRules
     /// </summary>
     public static string BudgetStatus(decimal remaining, decimal monthlyLimit)
     {
-        // TODO
-        throw new NotImplementedException();
+        if (monthlyLimit <= 0)
+            throw new InvalidExpenseException("Monthly limit must be positive.");
+
+        if (remaining < 0)
+            return "OVER BUDGET";
+
+        if (remaining < monthlyLimit * 0.10m)
+            return "Almost out";
+
+        return "On track";
     }
 
     /// <summary>
@@ -73,7 +108,8 @@ public static class BudgetRules
     public static string FormatCurrency(decimal amount)
     {
         // TODO: return FormatCurrency(amount, "$");
-        throw new NotImplementedException();
+
+        return FormatCurrency(amount, "$");
     }
 
     /// <summary>
@@ -82,7 +118,9 @@ public static class BudgetRules
     public static string FormatCurrency(decimal amount, string currencySymbol)
     {
         // TODO: use a "0.00" format string
-        throw new NotImplementedException();
+
+        return $"{currencySymbol}{amount:F2}";
+
     }
 }
 

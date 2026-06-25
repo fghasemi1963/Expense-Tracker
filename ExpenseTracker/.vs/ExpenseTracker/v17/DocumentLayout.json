@@ -1,17 +1,17 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Briging-Program_Humber-2026\\C#\\Assignment 2\\Assignment2With_NET8\\ExpenseTracker\\",
+  "WorkspaceRootPath": "D:\\Briging-Program_Humber-2026\\C#\\Expense-Tracker\\ExpenseTracker\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{90C87C1A-A137-4944-A9DE-20AF6E6FE54B}|ExpenseTracker.csproj|d:\\briging-program_humber-2026\\c#\\assignment 2\\assignment2with_net8\\expensetracker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{90C87C1A-A137-4944-A9DE-20AF6E6FE54B}|ExpenseTracker.csproj|d:\\briging-program_humber-2026\\c#\\expense-tracker\\expensetracker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{90C87C1A-A137-4944-A9DE-20AF6E6FE54B}|ExpenseTracker.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8CD7F4B1-561A-4D26-BD21-75EB5704FB45}|..\\ExpenseTracker.Tests\\ExpenseTracker.Tests.csproj|d:\\briging-program_humber-2026\\c#\\assignment 2\\assignment2with_net8\\expensetracker.tests\\budgetrulestests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{90C87C1A-A137-4944-A9DE-20AF6E6FE54B}|ExpenseTracker.csproj|d:\\briging-program_humber-2026\\c#\\expense-tracker\\expensetracker\\budgetrules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90C87C1A-A137-4944-A9DE-20AF6E6FE54B}|ExpenseTracker.csproj|solutionrelative:budgetrules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{90C87C1A-A137-4944-A9DE-20AF6E6FE54B}|ExpenseTracker.csproj|d:\\briging-program_humber-2026\\c#\\assignment 2\\assignment2with_net8\\expensetracker\\budgetrules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{90C87C1A-A137-4944-A9DE-20AF6E6FE54B}|ExpenseTracker.csproj|solutionrelative:budgetrules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Briging-Program_Humber-2026\\C#\\Assignment 2\\Assignment2With_NET8\\ExpenseTracker.Tests\\BudgetRulesTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -37,13 +37,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "BudgetRulesTests.cs",
               "DocumentMoniker": "D:\\Briging-Program_Humber-2026\\C#\\Assignment 2\\Assignment2With_NET8\\ExpenseTracker.Tests\\BudgetRulesTests.cs",
-              "RelativeDocumentMoniker": "..\\ExpenseTracker.Tests\\BudgetRulesTests.cs",
+              "RelativeDocumentMoniker": "..\\..\\Assignment 2\\Assignment2With_NET8\\ExpenseTracker.Tests\\BudgetRulesTests.cs",
               "ToolTip": "D:\\Briging-Program_Humber-2026\\C#\\Assignment 2\\Assignment2With_NET8\\ExpenseTracker.Tests\\BudgetRulesTests.cs",
-              "RelativeToolTip": "..\\ExpenseTracker.Tests\\BudgetRulesTests.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAAgAAAAAAAAAA==",
+              "RelativeToolTip": "..\\..\\Assignment 2\\Assignment2With_NET8\\ExpenseTracker.Tests\\BudgetRulesTests.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAEgAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-24T18:05:46.297Z",
               "EditorCaption": ""
@@ -52,24 +52,24 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Briging-Program_Humber-2026\\C#\\Assignment 2\\Assignment2With_NET8\\ExpenseTracker\\Program.cs",
+              "DocumentMoniker": "D:\\Briging-Program_Humber-2026\\C#\\Expense-Tracker\\ExpenseTracker\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "D:\\Briging-Program_Humber-2026\\C#\\Assignment 2\\Assignment2With_NET8\\ExpenseTracker\\Program.cs",
+              "ToolTip": "D:\\Briging-Program_Humber-2026\\C#\\Expense-Tracker\\ExpenseTracker\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKQAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-24T17:41:27.158Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "BudgetRules.cs",
-              "DocumentMoniker": "D:\\Briging-Program_Humber-2026\\C#\\Assignment 2\\Assignment2With_NET8\\ExpenseTracker\\BudgetRules.cs",
+              "DocumentMoniker": "D:\\Briging-Program_Humber-2026\\C#\\Expense-Tracker\\ExpenseTracker\\BudgetRules.cs",
               "RelativeDocumentMoniker": "BudgetRules.cs",
-              "ToolTip": "D:\\Briging-Program_Humber-2026\\C#\\Assignment 2\\Assignment2With_NET8\\ExpenseTracker\\BudgetRules.cs",
+              "ToolTip": "D:\\Briging-Program_Humber-2026\\C#\\Expense-Tracker\\ExpenseTracker\\BudgetRules.cs",
               "RelativeToolTip": "BudgetRules.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAAFAAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-24T17:39:24.102Z",
               "EditorCaption": ""

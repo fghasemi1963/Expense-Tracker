@@ -8,6 +8,6 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = ExpenseTracker.Tests
-build_property.ProjectDir = D:\Briging-Program_Humber-2026\C#\Assignment 2\Assignment2With_NET8\ExpenseTracker.Tests\
+build_property.ProjectDir = D:\Briging-Program_Humber-2026\C#\Expense-Tracker\ExpenseTracker.Tests\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
